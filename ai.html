@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Platform | Infinite Carbon Corporation</title>
+    <meta name="description" content="Explore Infinite Carbon Corporation's AI-enabled carbon intelligence platform for biomass evaluation, pyrolysis optimization, carbon estimates, and customer reporting.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body data-page="ai">
+    <header class="site-header">
+      <a class="brand" href="index.html"><img src="assets/img/infinite-carbon-logo.svg" alt="Infinite Carbon Corporation"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="navHome">Home</a><a href="about.html" data-i18n="navAbout">About</a><a href="services.html" data-i18n="navServices">Services</a><a href="ai.html" data-i18n="navAi">AI Platform</a><a href="investors.html" data-i18n="navInvestors">Investors</a><a href="contact.html" data-i18n="navContact">Contact</a>
+      </nav>
+      <select class="language-select" aria-label="Select language"><option value="en">English</option><option value="fr">French</option><option value="zh">Chinese</option><option value="th">Thai</option></select>
+    </header>
+    <main>
+      <section class="page-hero ai-hero">
+        <p class="eyebrow" data-i18n="aiEyebrow">AI platform</p>
+        <h1 data-i18n="aiHeroTitle">Carbon intelligence for smarter biomass decisions.</h1>
+        <p data-i18n="aiHeroText">ICC is onboarding AI to help customers evaluate biomass opportunities, optimize conversion pathways, and understand carbon outcomes with clearer, faster, and more actionable data.</p>
+      </section>
+
+      <section class="section ai-dashboard">
+        <div class="dashboard-panel">
+          <div class="dashboard-topline">
+            <span data-i18n="aiDashLabel">Carbon intelligence model</span>
+            <strong>ICC-AI</strong>
+          </div>
+          <div class="dashboard-grid">
+            <div><small data-i18n="aiDash1">Feedstock score</small><strong>87%</strong></div>
+            <div><small data-i18n="aiDash2">Process confidence</small><strong>High</strong></div>
+            <div><small data-i18n="aiDash3">Reporting status</small><strong>Ready</strong></div>
+          </div>
+          <div class="signal-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div>
+          <p class="eyebrow" data-i18n="aiWhyEyebrow">Why it matters</p>
+          <h2 data-i18n="aiWhyTitle">Customers need confidence before they commit biomass, land, or capital.</h2>
+          <p data-i18n="aiWhyText">AI can make carbon projects easier to understand by connecting feedstock quality, operating data, lab results, soil goals, and reporting needs into one decision-support layer.</p>
+        </div>
+      </section>
+
+      <section class="section cards four-col">
+        <article class="feature-card"><span class="card-icon">01</span><h3 data-i18n="aiFeature1Title">Feedstock matching</h3><p data-i18n="aiFeature1Text">Screen wood residuals and biomass streams for suitability, consistency, and likely carbon product fit.</p></article>
+        <article class="feature-card"><span class="card-icon">02</span><h3 data-i18n="aiFeature2Title">Process optimization</h3><p data-i18n="aiFeature2Text">Support pyrolysis planning with recommendations around temperature windows, throughput, and product goals.</p></article>
+        <article class="feature-card"><span class="card-icon">03</span><h3 data-i18n="aiFeature3Title">Carbon estimates</h3><p data-i18n="aiFeature3Text">Help partners understand potential carbon storage, energy value, and soil amendment outcomes before deployment.</p></article>
+        <article class="feature-card"><span class="card-icon">04</span><h3 data-i18n="aiFeature4Title">Customer reporting</h3><p data-i18n="aiFeature4Text">Turn operational data into plain-language summaries for buyers, growers, industrial users, and sustainability teams.</p></article>
+      </section>
+
+      <section class="split-section">
+        <div class="split-image ai-network" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="split-content">
+          <p class="eyebrow" data-i18n="aiWorkflowEyebrow">Workflow</p>
+          <h2 data-i18n="aiWorkflowTitle">From raw biomass data to customer-ready insight.</h2>
+          <ul class="process-list">
+            <li><strong data-i18n="aiWorkflow1Title">Capture</strong><span data-i18n="aiWorkflow1Text">Collect feedstock, process, lab, and partner requirement data.</span></li>
+            <li><strong data-i18n="aiWorkflow2Title">Model</strong><span data-i18n="aiWorkflow2Text">Use AI-assisted analysis to compare pathways and surface tradeoffs.</span></li>
+            <li><strong data-i18n="aiWorkflow3Title">Report</strong><span data-i18n="aiWorkflow3Text">Deliver clear summaries that help customers move from interest to action.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section calculator-launch-section" id="carbon-credit-calculator">
+        <div class="calculator-intro">
+          <p class="eyebrow">Carbon credit calculator</p>
+          <h2>Estimate biomass carbon credit potential.</h2>
+          <p>This calculator provides a preliminary estimate of potential tonnes of CO2e stored as stable biocarbon. It is designed for global project screening and customer conversations, not final credit issuance.</p>
+          <button class="btn btn-primary" type="button" data-open-calculator>Open calculator</button>
+        </div>
+      </section>
+
+      <div class="calculator-modal" id="calculatorModal" aria-hidden="true">
+        <div class="calculator-modal-backdrop" data-close-calculator></div>
+        <div class="calculator-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="calculatorTitle">
+          <button class="calculator-close" type="button" aria-label="Close calculator" data-close-calculator>×</button>
+          <div class="calculator-intro modal-intro">
+            <p class="eyebrow">Carbon credit calculator</p>
+            <h2 id="calculatorTitle">Estimate biomass carbon credit potential.</h2>
+            <p>Enter project details, calculate estimated credits, then download a branded PDF report.</p>
+          </div>
+        <div class="calculator-layout">
+          <form class="calculator-form" id="carbonCalculator">
+            <fieldset>
+              <legend>Customer details</legend>
+              <div class="form-row">
+                <label><span>Name</span><input type="text" name="customerName" required placeholder="Full name"></label>
+                <label><span>Email</span><input type="email" name="email" required placeholder="name@example.com"></label>
+              </div>
+              <div class="form-row">
+                <label><span>Company / organization</span><input type="text" name="company" placeholder="Optional"></label>
+                <label><span>Project country</span><select name="country" id="countrySelect" required></select></label>
+              </div>
+              <div class="form-row">
+                <label><span>Province / state / carbon market region</span><select name="jurisdiction" id="jurisdictionSelect" required></select></label>
+                <label><span>Jurisdiction adjustment</span><input type="text" name="jurisdictionFactorDisplay" id="jurisdictionFactorDisplay" readonly></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Biomass input</legend>
+              <label><span>Biomass type</span><select name="biomassType" id="biomassType" required></select></label>
+              <div class="form-row">
+                <label><span>Wet biomass quantity</span><input type="number" name="quantity" min="0.001" step="0.001" required placeholder="1000"></label>
+                <label><span>Unit</span><select name="unit"><option value="tonnes">Metric tonnes</option><option value="kg">Kilograms</option><option value="shortTons">US short tons</option><option value="lb">Pounds</option></select></label>
+              </div>
+              <div class="form-row">
+                <label><span>Moisture content (%)</span><input type="number" name="moisture" min="0" max="95" step="0.1" required></label>
+                <label><span>Expected biochar yield (% of dry biomass)</span><input type="number" name="biocharYield" min="1" max="80" step="0.1" required></label>
+              </div>
+              <div class="form-row">
+                <label><span>Biochar carbon fraction (%)</span><input type="number" name="carbonFraction" min="1" max="95" step="0.1" required></label>
+                <label><span>Permanence / eligible fraction (%)</span><input type="number" name="permanence" min="1" max="100" step="0.1" value="80" required></label>
+              </div>
+            </fieldset>
+
+            <div class="calculator-actions">
+              <button class="btn btn-primary" type="submit">Calculate credits</button>
+              <button class="btn btn-secondary dark" type="button" id="downloadPdf" disabled>Download PDF report</button>
+            </div>
+          </form>
+
+          <aside class="calculator-results" id="calculatorResults" aria-live="polite">
+            <p class="eyebrow">Estimated result</p>
+            <strong class="result-number">0.00</strong>
+            <span>estimated carbon credits (tCO2e)</span>
+            <dl>
+              <div><dt>Dry biomass</dt><dd id="dryBiomass">0.00 t</dd></div>
+              <div><dt>Biochar output</dt><dd id="biocharOutput">0.00 t</dd></div>
+              <div><dt>Stable carbon</dt><dd id="stableCarbon">0.00 t C</dd></div>
+              <div><dt>CO2e storage</dt><dd id="co2eStorage">0.00 tCO2e</dd></div>
+              <div><dt>Jurisdiction</dt><dd id="selectedJurisdiction">Not selected</dd></div>
+              <div><dt>Adjusted estimate</dt><dd id="adjustedCredits">0.00 credits</dd></div>
+            </dl>
+            <p class="calculator-note">Assumption: 1 credit equals 1 metric tonne CO2e. Jurisdiction adjustment is a high-level market/readiness screening factor only. Final credits depend on project boundary, methodology, verification, registry approval, durability, leakage, emissions, and local regulation.</p>
+          </aside>
+        </div>
+        </div>
+      </div>
+
+      <section class="cta-section">
+        <h2 data-i18n="aiCtaTitle">Want AI-backed insight for your biomass or carbon program?</h2>
+        <p data-i18n="aiCtaText">Share your feedstock, site, soil, or reporting goals and we will explore where ICC's AI-enabled workflow can help.</p>
+        <a class="btn btn-primary" href="contact.html" data-i18n="aiCtaButton">Talk to ICC</a>
+      </section>
+    </main>
+    <footer class="site-footer"><div><strong>Infinite Carbon Corporation</strong><p data-i18n="footerText">Sequestering carbon and reducing the environmental impact of industrial and agricultural operations.</p></div><div class="footer-links"><a href="tel:14039917285">403-991-7285</a><a href="mailto:paulh@infinite-carbon.com">paulh@infinite-carbon.com</a><a href="https://infinite-carbon.com/">infinite-carbon.com</a><div class="social-links" aria-label="Social media links"><a href="https://facebook.com/infinitecarbon" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3.1 0-5 1.9-5 5v3H6v4h3v8h4v-8h3.2l.8-4h-4V9c0-.7.3-1 1-1z"/></svg></a><a href="https://instagram.com/infinitecarbon" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.1 2A3.7 3.7 0 0 0 4 7.7v8.6A3.7 3.7 0 0 0 7.7 20h8.6a3.7 3.7 0 0 0 3.7-3.7V7.7A3.7 3.7 0 0 0 16.3 4H7.7zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-2.4a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg></a><a href="https://linkedin.com/company/infinite-carbon" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 10h4v11H3V10zm6 0h3.8v1.5h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5H9V10z"/></svg></a><a href="https://x.com/infinitecarbon" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 10.4 22.1 2h-2.3l-6.2 7.1L8.6 2H2l7.8 11.1L2 22h2.3l6.6-7.5 5.3 7.5H22l-7.3-11.6zM12 12.9l-1-1.4L5.2 3.8h2.4l4.7 6.3 1 1.4 6.1 8.7H17l-5-7.3z"/></svg></a></div></div></footer>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

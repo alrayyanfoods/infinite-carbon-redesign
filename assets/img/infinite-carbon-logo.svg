@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 260" role="img" aria-labelledby="title desc">
+  <title id="title">Infinite Carbon Corporation</title>
+  <desc id="desc">Infinite Carbon Corporation logo with infinity symbol and tagline carbon solutions for the future.</desc>
+  <g fill="#111111">
+    <path d="M493.1 67.5c38.5-32 72.8-47.5 104-47.5-26 9.8-51.4 29.4-81.5 58.7-25.9 25.1-47.7 48.4-78.1 63.7-18.7 9.4-37.5 14.2-57 16.2 33-13.7 69.1-54.7 112.6-91.1z"/>
+    <path d="M468.1 72.9c-35.3-18.7-66.2-31-94.9-29.3-33.6 2-52.5 24.1-57.4 51.5-3.3 18.3-.2 37.3 12.9 53.3-22.1-17.4-29.5-43.9-23.7-69.7 6.3-28.2 29.9-53.7 67.5-54.6 32.5-.8 64.3 17.7 95.6 48.8z"/>
+    <path d="M511.9 107.1c35.3 18.7 66.2 31 94.9 29.3 33.6-2 52.5-24.1 57.4-51.5 3.3-18.3.2-37.3-12.9-53.3 22.1 17.4 29.5 43.9 23.7 69.7-6.3 28.2-29.9 53.7-67.5 54.6-32.5.8-64.3-17.7-95.6-48.8z"/>
+  </g>
+  <text x="490" y="205" text-anchor="middle" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="800" letter-spacing="-1">
+    Infinite Carbon Corporation
+  </text>
+  <text x="490" y="244" text-anchor="middle" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="18">
+    CARBON SOLUTIONS FOR THE FUTURE
+  </text>
+</svg>
